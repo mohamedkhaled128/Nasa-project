@@ -1,0 +1,142 @@
+[
+  {
+    "id": "gate",
+    "type": "start",
+    "title": "واجهة المبنى - البوابة",
+    "shortComment": "أولاً: نظرة خارجية للمبنى. انقر لرؤية صورة الغلاف.",
+    "description": "صورة توضيحية للواجهة الخارجية، تحتوي على مداخل التسجيل ومكان القاعة الرئيسية.",
+    "img": "assets/gate.jpg",
+    "xPercent": -70,
+    "yPercent": 154
+  },
+  {
+    "id": "path1",
+    "type": "path",
+    "title": "الطريق الرئيسي",
+    "shortComment": "هذا هو الطريق إلى القاعات. هل تريد رؤية المسار؟",
+    "description": "خريطة السلوك في الحديقة المؤدية إلى قاعات التحدي.",
+    "img": "assets/path1.jpg",
+    "xPercent": -56,
+    "yPercent": 140
+  },
+  {
+    "id": "roomA",
+    "type": "room1",
+    "title": "قاعة A - تحديات برمجة",
+    "shortComment": "قاعة A — تحديات البرمجة الأساسية.",
+    "description": "تفاصيل الأجهزة، الشبكة، والقواعد الخاصة بتحدي قاعة A.",
+    "img": "assets/roomA.jpg",
+    "xPercent": -35,
+    "yPercent": 128
+  },
+  {
+    "id": "roomB",
+    "type": "room2",
+    "title": "قاعة B - تحديات برمجة",
+    "shortComment": "قاعة B — تحديات البرمجة المتوسطة.",
+    "description": "تفاصيل الأجهزة، الشبكة، والقواعد الخاصة بتحدي قاعة B.",
+    "img": "assets/roomB.jpg",
+    "xPercent": -16,
+    "yPercent": 121
+  },
+  {
+    "id": "roomC",
+    "type": "room3",
+    "title": "قاعة C - تحديات برمجة",
+    "shortComment": "قاعة C — تحديات البرمجة المتقدمة.",
+    "description": "تفاصيل الأجهزة، الشبكة، والقواعد الخاصة بتحدي قاعة C.",
+    "img": "assets/roomC.jpg",
+    "xPercent": 5,
+    "yPercent": 108
+  },
+  {
+    "id": "lobby",
+    "type": "area",
+    "title": "الردهة الرئيسية",
+    "shortComment": "منطقة الاستقبال والتسجيل.",
+    "description": "الردهة الرئيسية لاستقبال المشاركين وتوزيع بطاقات الدخول.",
+    "img": "assets/lobby.jpg",
+    "xPercent": 23,
+    "yPercent": 90
+  },
+  {
+    "id": "path2",
+    "type": "path",
+    "title": "الطريق الجانبي",
+    "shortComment": "مسار إضافي إلى القاعات الفرعية.",
+    "description": "خريطة المسار الجانبي المؤدي إلى قاعات أخرى.",
+    "img": "assets/path2.jpg",
+    "xPercent": 35,
+    "yPercent": 80
+  },
+  {
+    "id": "roomD",
+    "type": "room4",
+    "title": "قاعة D - تحديات الذكاء الاصطناعي",
+    "shortComment": "قاعة D — تحديات برمجة الذكاء الاصطناعي.",
+    "description": "تفاصيل الأجهزة والبرامج الخاصة بتحديات الذكاء الاصطناعي في قاعة D.",
+    "img": "assets/roomD.jpg",
+    "xPercent": 50,
+    "yPercent": 72
+  },
+  {
+    "id": "roomE",
+    "type": "room5",
+    "title": "قاعة E - تحديات الأمن السيبراني",
+    "shortComment": "قاعة E — تحديات الأمن السيبراني.",
+    "description": "تفاصيل الأجهزة والشبكات الآمنة لتحديات الأمن السيبراني في قاعة E.",
+    "img": "assets/roomE.jpg",
+    "xPercent": 65,
+    "yPercent": 68
+  },
+  {
+    "id": "restArea",
+    "type": "area",
+    "title": "منطقة الراحة",
+    "shortComment": "منطقة للراحة والاسترخاء.",
+    "description": "منطقة مخصصة لتناول الطعام والمشروبات أثناء الاستراحة.",
+    "img": "assets/restArea.jpg",
+    "xPercent": 77,
+    "yPercent": 69
+  },
+  {
+    "id": "workshop",
+    "type": "room6",
+    "title": "قاعة الورش",
+    "shortComment": "ورش عمل تقنية تفاعلية.",
+    "description": "قاعة مخصصة لورش العمل التفاعلية في مجالات البرمجة والتكنولوجيا.",
+    "img": "assets/workshop.jpg",
+    "xPercent": 90,
+    "yPercent": 72
+  },
+  {
+    "id": "exhibition",
+    "type": "area",
+    "title": "منطقة المعرض",
+    "shortComment": "معرض لعرض المشاريع التقنية.",
+    "description": "منطقة مخصصة لعرض المشاريع التقنية والابتكارات.",
+    "img": "assets/exhibition.jpg",
+    "xPercent": 84,
+    "yPercent": 63
+  },
+  {
+    "id": "roomF",
+    "type": "room7",
+    "title": "قاعة F - تحديات تصميم الواجهات",
+    "shortComment": "قاعة F — تحديات تصميم واجهات المستخدم.",
+    "description": "تفاصيل الأدوات والبرامج الخاصة بتحديات تصميم واجهات المستخدم في قاعة F.",
+    "img": "assets/roomF.jpg",
+    "xPercent": 76,
+    "yPercent": 46
+  },
+  {
+    "id": "exit",
+    "type": "end",
+    "title": "المخرج",
+    "shortComment": "نهاية الجولة عند المخرج.",
+    "description": "المخرج الرئيسي للمبنى، يحتوي على لوحة شكر للمشاركين.",
+    "img": "assets/exit.jpg",
+    "xPercent": 53,
+    "yPercent": 30
+  }
+]

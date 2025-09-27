@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Join NASA Space Apps Challenge 2025: explore, build, and collaborate on space exploration solutions with an interactive experience." />
+    <title>NASA Space Apps Challenge 2025</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="Css/stayl.css" />
+</head>
+<body>
+    <!-- Static Space Background -->
+    <div class="space-background"></div>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo-wrapper">
+                <div class="logo-icon"></div>
+                <div class="logo-text">
+                    <div class="logo-title">NASA Space Apps</div>
+                    <div class="logo-subtitle">Challenge 2025</div>
+                </div>
+            </div>
+
+            <nav aria-label="Primary">
+                <ul id="primary-navigation" class="nav-menu" role="menubar">
+                    <li>
+                        <a href="#home" class="nav-link active" aria-current="page">
+                            <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="map-nasa/index.html" class="nav-link">
+                            <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+                            Interactive Map
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Judges.html" class="nav-link">
+                            <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                            Judges
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Resources.html" class="nav-link">
+                            <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            Resources
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button class="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+        </div>
+    </header>
+
+    <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="floating-logo">
+            <div class="floating-logo-inner">
+                <div class="rocket-icon">🚀</div>
+            </div>
+        </div>
+
+        <h1 class="hero-title">
+            <span class="hero-title-line">NASA SPACE APPS</span>
+            <span class="hero-title-line">CHALLENGE 2025</span>
+        </h1>
+
+        <p class="hero-description">
+            Join the world's largest global hackathon. Build solutions for<br>
+            space exploration and help us reach for the stars! 🚀
+        </p>
+
+        <a class="cta-button" href="map.html">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+            Explore Venus Map
+        </a>
+
+        <div class="scroll-indicator">
+            <div class="scroll-indicator-icon"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-value" data-target="50">0</span>
+                <span class="stat-label">Teams</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" data-target="200">0</span>
+                <span class="stat-label">Participants</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" data-target="25">0</span>
+                <span class="stat-label">Mentors</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" data-target="48">0</span>
+                <span class="stat-label">Hours</span>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- External JS -->
+    <script src="Js/home.js" defer></script>
+</body>
+</html>
